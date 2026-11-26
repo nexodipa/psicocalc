@@ -1,4 +1,25 @@
-# Psicocalc: demostración técnica de captura y cálculo psicométrico
+# Psicocalc
+
+> **Status: technical demonstration. Not validated for clinical or forensic use. Do not use with real people.**
+
+## 60-second pitch
+
+**Problem.** Capturing questionnaire scores, computing derived scores and drawing profile charts by hand is slow and error-prone.
+
+**Solution.** A browser prototype that captures scores for several psychological questionnaires, calculates derived scores, draws graphical profiles and composes an A4 report clearly marked as a demonstration document.
+
+**Stack.** TypeScript, React, Vite, Tailwind CSS, Vitest, deployed on Vercel.
+
+**Decisions worth a look.**
+1. Everything runs in the browser, so no personal data is sent to a server.
+2. Conversions use a generic, illustrative formula, never the official norm tables of commercial tests.
+3. The limits are stated up front (see "What it is not" below), and the tests check the code's logic, not clinical validity.
+
+---
+
+## Documentación en español
+
+### Psicocalc: demostración técnica de captura y cálculo psicométrico
 
 > **Estado: demostración técnica. No está validada para uso clínico ni pericial. No la uses con personas reales.**
 
