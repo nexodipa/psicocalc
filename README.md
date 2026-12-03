@@ -1,6 +1,10 @@
-# Psicocalc
+# PsicoCalc · Questionnaire workflow demo
 
-> **Status: technical demonstration. Not validated for clinical or forensic use. Do not use with real people.**
+A bilingual portfolio prototype for entering fictional questionnaire scores, inspecting a profile chart and generating a clearly marked A4 sample report.
+
+> **Technical demonstration only.** Not validated for clinical, forensic or individual assessment use. Do not enter real personal data or interpret its demo scores as official results.
+
+[Run locally](#ejecución-local) · [Read the technical audit](AUDITORIA.md) · [Documentación en español](#documentación-en-español)
 
 ## 60-second pitch
 
@@ -79,4 +83,4 @@ Proyecto de portafolio de Nexo Digital Partners. Úsalo solo con datos ficticios
 
 ## Instrumentos visibles en la versión pública
 
-La demo pública muestra solo PHQ-9, GAD-7 y SDQ, que son de uso libre. El resto del catálogo (35 instrumentos) pertenece a editoriales comerciales o tiene puntuaciones sin verificar (ver `AUDITORIA.md`), y queda oculto en la interfaz. Se activa con `VITE_ENABLE_RESTRICTED_INSTRUMENTS=true`. Ocultarlos no elimina el código ni el historial de git. Los textos de los ítems del SDQ no son los oficiales: usa la versión de sdqinfo.org antes de cualquier uso real.
+La configuración pública está pensada para mostrar solo PHQ-9, GAD-7 y SDQ como ejemplos de interfaz. Los textos de los ítems del SDQ no son los oficiales. Los instrumentos comerciales o con puntuaciones no verificadas quedan fuera de ese recorrido, pero ocultarlos en la interfaz no elimina el código ni el historial. Lee la [auditoría técnica y sus límites](AUDITORIA.md) antes de reutilizar cualquier componente; esta demo no habilita el uso de instrumentos ni de baremos.
